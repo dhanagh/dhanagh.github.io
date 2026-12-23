@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>28影院_28影院在线选座_28影院会员观影攻略</title>
+<meta name="description" content="28影院官方页：了解28影院激光放映厅、杜比音效影厅、会员储值、时段票价与线上选座流程，查看28影院热映影片与观影贴士。">
+<meta name="keywords" content="28影院,28影院在线选座,28影院会员观影攻略,28影院影厅,28影院票价">
+<meta property="og:title" content="28影院_28影院在线选座_28影院会员观影攻略">
+<meta property="og:description" content="28影院激光放映厅、会员储值、在线选座与观影贴士，一页了解品牌与影讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1b3a5b;
+  --brand-2:#2f7d8f;
+  --accent:#e0a03c;
+  --accent-soft:#f6e6cb;
+  --ink:#16202b;
+  --ink-2:#4b5968;
+  --line:#dde4eb;
+  --bg:#f3f6f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,43,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(100% - 2rem,var(--max));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.3rem;letter-spacing:.04em;
+  color:var(--brand);text-decoration:none;white-space:nowrap;
+}
+.logo-badge{
+  width:38px;height:38px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:#142c45;}
+.main-nav{margin-left:auto;}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.42rem .7rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+}
+.main-nav a:hover,.main-nav a.active{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+.header-actions{display:flex;align-items:center;gap:.5rem;}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  width:150px;padding:.45rem .7rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;background:#fbfcfe;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);background:#fff;}
+.search-btn{
+  margin-left:.35rem;border:0;background:var(--brand-2);color:#fff;
+  padding:.45rem .75rem;border-radius:10px;cursor:pointer;font-size:.88rem;
+}
+.search-btn:hover{background:#26697a;}
+.search-hint{
+  position:absolute;top:calc(100% + .4rem);left:0;width:min(320px,90vw);
+  background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);
+  padding:.5rem;font-size:.85rem;display:none;z-index:60;
+}
+.search-hint.show{display:block;}
+.search-hint li{list-style:none;padding:.35rem .45rem;border-radius:8px;color:var(--ink-2);}
+.search-hint li:hover{background:var(--accent-soft);}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#12293f 0%,#1b3a5b 45%,#2f7d8f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(224,160,60,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;
+  padding:3.6rem 0 3.2rem;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.3;margin:0 0 1rem;}
+.hero h1 span{color:var(--accent);}
+.hero p{margin:0 0 1.4rem;max-width:56ch;color:#dbe7f1;}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .7rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.25rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#2b1c02;}
+.btn-primary:hover{background:#edb24d;text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;}
+.hero-stats div{min-width:96px;}
+.hero-stats strong{display:block;font-size:1.45rem;color:var(--accent);}
+.hero-stats span{font-size:.85rem;color:#c9d9e6;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:64ch;margin-bottom:1.9rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .6rem;color:var(--brand);}
+.section-head p{margin:0;color:var(--ink-2);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.4rem;
+}
+.alt{background:#fff;border-block:1px solid var(--line);}
+
+/* cards */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;transition:transform .25s ease,box-shadow .25s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(22,32,43,.16);}
+.card-body{padding:1.1rem 1.2rem 1.3rem;}
+.card h3{margin:.1rem 0 .5rem;font-size:1.08rem;color:var(--brand);}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem;}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#e6edf3;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
+.card:hover .card-media img{transform:scale(1.04);}
+.tag{
+  display:inline-block;padding:.15rem .55rem;border-radius:999px;font-size:.76rem;
+  background:var(--accent-soft);color:#7a5210;margin-bottom:.5rem;font-weight:700;
+}
+
+/* films */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.film-sub{font-size:.86rem;color:var(--ink-2);margin:.55rem 0 0;display:flex;gap:.6rem;flex-wrap:wrap;}
+.film-actions{display:flex;gap:.6rem;margin-top:.8rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfcfe;color:var(--ink-2);
+  padding:.35rem .7rem;border-radius:9px;font-size:.84rem;cursor:pointer;font-weight:600;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#7a5210;}
+
+/* hall list */
+.hall-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.hall{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow);
+}
+.hall-img{width:132px;flex:0 0 132px;border-radius:12px;overflow:hidden;}
+.hall-img img{width:100%;height:100%;object-fit:cover;}
+.hall h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand);}
+.hall p{margin:.35rem 0 0;font-size:.92rem;color:var(--ink-2);}
+
+/* price table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.94rem;}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:#eef3f8;color:var(--brand);font-weight:700;}
+tbody tr:hover{background:#f7fafc;}
+td.price{font-weight:800;color:var(--brand-2);}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f6f9fc;}
+.faq-q .mark{color:var(--brand-2);font-size:1.15rem;transition:transform .25s ease;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.95rem;}
+
+/* notes / editorial */
+.note-list{display:grid;gap:1rem;}
+.note{
+  background:#fff;border-left:4px solid var(--accent);border-radius:12px;
+  padding:1rem 1.2rem;box-shadow:var(--shadow);
+}
+.note h3{margin:0 0 .35rem;font-size:1.02rem;color:var(--brand);}
+.note p{margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* quote strip */
+.strip{
+  background:linear-gradient(100deg,var(--brand) 0%,#24506f 55%,var(--brand-2) 100%);
+  color:#fff;border-radius:20px;padding:2rem 1.6rem;text-align:center;
+}
+.strip h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.4vw,1.7rem);}
+.strip p{margin:0 auto 1.2rem;max-width:60ch;color:#d7e5ef;}
+
+/* footer */
+.site-footer{background:#122536;color:#c6d5e2;padding:2.8rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+.site-footer p{margin:0;font-size:.9rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#bcd0e0;}
+.site-footer a:hover{color:var(--accent);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#93a9bc;
+}
+
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#12293f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:opacity .28s ease,transform .28s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,20,30,.55);display:none;place-items:center;
+  z-index:120;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand);}
+.modal p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem;}
+.modal .close{margin-top:.6rem;width:100%;background:var(--brand-2);color:#fff;border:0;
+  padding:.65rem;border-radius:10px;cursor:pointer;font-weight:700;}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:#142c45;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.4rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:860px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1rem 1rem;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.65rem .5rem;font-size:1rem;}
+  .header-inner{flex-wrap:wrap;position:relative;}
+  .header-actions{width:100%;order:3;}
+  .search-box input{width:100%;}
+  .search-box{width:100%;}
+  .nav-toggle{order:2;}
+  .main-nav{margin-left:0;}
+}
+@media (max-width:768px){
+  .grid-3,.grid-2,.hall-list,.footer-grid{grid-template-columns:1fr;}
+  .hall{flex-direction:column;}
+  .hall-img{width:100%;flex:auto;aspect-ratio:16/9;}
+  section{padding:2.4rem 0;}
+  .hero-stats{gap:1.1rem;}
+  .footer-bottom{flex-direction:column;gap:.4rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="28影院首页">
+      <span class="logo-badge" aria-hidden="true">28</span>28影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand" class="active">品牌概览</a></li>
+        <li><a href="#films">热映片单</a></li>
+        <li><a href="#halls">影厅配置</a></li>
+        <li><a href="#tickets">票价与会员</a></li>
+        <li><a href="#news">观影资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box" role="search">
+        <label class="skip" for="siteSearch">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索影片或影厅" autocomplete="off">
+        <button class="search-btn" id="searchBtn" type="button">搜索</button>
+        <ul class="search-hint" id="searchHint" aria-live="polite"></ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-tag">激光放映 · 沉浸音效 · 会员优先选座</span>
+        <h1>28影院<span>：把每一场电影，都放成首映的样子</span></h1>
+        <p>28影院是一家以放映品质为核心的连锁品牌影院，覆盖激光放映厅、沉浸音效厅与小型私享厅三类空间。我们相信，观众记住的不是银幕有多大，而是画面是否通透、声音是否有层次、座位是否让人放松。在这里，你可以提前三天完成28影院在线选座，也可以用会员积分兑换黄金时段的场次。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#films">查看热映片单</a>
+          <a class="btn btn-ghost" href="#tickets">了解票价与会员</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>在营影厅</span></div>
+          <div><strong>4K</strong><span>激光放映标准</span></div>
+          <div><strong>7.1</strong><span>沉浸音效声道</span></div>
+          <div><strong>3天</strong><span>提前选座周期</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="28影院激光放映厅内部，观众席与银幕灯光整齐亮起" width="1000" height="667" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="brand">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Brand Overview</span>
+        <h2>28影院的品牌主张与放映标准</h2>
+        <p>从放映机选型到座椅间距，28影院把标准写在观众看不到的地方：银幕亮度 mantener 在下限之上、厅内混响时间控制在合适区间、每场开映前完成一次完整巡检。这些细节决定了同一部片子在不同影院的观感差异。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="28影院放映机房内的激光放映机与散热风道" width="700" height="437" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">画面</span>
+            <h3>激光光源与高动态范围</h3>
+            <p>28影院全线主力厅采用激光光源放映机，配合高动态范围片源调校，暗部层次与高光过渡更平滑。针对动画与特效片，我们额外做亮度补偿，避免夜间场景出现糊成一片的情况。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=700&q=70" alt="28影院影厅墙面吸音结构与环绕音箱阵列" width="700" height="437" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">声音</span>
+            <h3>环绕声道与厅内声学处理</h3>
+            <p>厅内墙面与顶面采用吸音与扩散组合处理，环绕音箱按座位区对称布置。对白清晰度被放在第一位，低频补强只在动作片段落动态跟进，避免长时间轰头造成的听觉疲劳。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="28影院座椅区，宽排距坐席与中央通道" width="700" height="437" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">空间</span>
+            <h3>宽排距与视线抬升设计</h3>
+            <p>28影院主力厅排距在1.2米以上，座椅靠背角度与排间高差经过逐排计算，保证后排视线不被遮挡。中央通道两侧留出扶手位，家庭观众可以更方便地中途离场。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="films">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Now Showing</span>
+        <h2>28影院热映片单与场次类型</h2>
+        <p>下方片单按类型筛选，点击标签即可切换。每部影片标注推荐影厅与建议时段，方便首次来28影院的观众快速做决定。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影片类型筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="scifi" type="button">科幻</button>
+        <button class="chip" data-filter="drama" type="button">剧情</button>
+        <button class="chip" data-filter="anim" type="button">动画</button>
+        <button class="chip" data-filter="action" type="button">动作</button>
+      </div>
+
+      <div class="grid grid-3" id="filmGrid">
+        <article class="card" data-type="scifi">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="科幻影片《星轨回声》中轨道空间站与地球弧线" width="700" height="437" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">科幻</span>
+            <h3>星轨回声</h3>
+            <p>一趟为期九年的深空任务，用一段断续回收的语音日志串起两个人的时间差。低频段落集中在结尾二十分钟，建议选择28影院沉浸音效厅。</p>
+            <p class="film-sub"><span>推荐影厅：沉浸音效厅</span><span>场次：19:30</span></p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" type="button">♡ 想看 <span class="count">128</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="drama">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="剧情片《长街有雨》中的雨天街角与行人" width="700" height="437" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">剧情</span>
+            <h3>长街有雨</h3>
+            <p>一位修表匠与一位夜班司机在小城里的十三个雨天。全片几乎无配乐，靠环境声推进，适合在28影院激光厅体验细节层次。</p>
+            <p class="film-sub"><span>推荐影厅：激光标准厅</span><span>场次：15:20</span></p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" type="button">♡ 想看 <span class="count">96</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="anim">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=700&q=70" alt="动画电影《纸灯游记》里的暖色街景与灯笼" width="700" height="437" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">动画</span>
+            <h3>纸灯游记</h3>
+            <p>小镇少年用一盏纸灯走完三百里山路。色彩饱和度高，28影院激光厅做过亮度补偿，儿童场次可提供增高坐垫。</p>
+            <p class="film-sub"><span>推荐影厅：激光标准厅</span><span>场次：10:40</span></p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" type="button">♡ 想看 <span class="count">174</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="action">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="动作片《逆风航道》中的高速追逐与车灯轨迹" width="700" height="437" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">动作</span>
+            <h3>逆风航道</h3>
+            <p>跨洋货轮的七十二小时救援。中段连续二十分钟动作长镜头，28影院沉浸音效厅的低频控制会明显更稳。</p>
+            <p class="film-sub"><span>推荐影厅：沉浸音效厅</span><span>场次：21:10</span></p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" type="button">♡ 想看 <span class="count">142</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="drama">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1585647347384-2593bc35786b?auto=format&fit=crop&w=700&q=70" alt="剧情片《第七次晚安》中的夜间窗边人物与暖灯" width="700" height="437" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">剧情</span>
+            <h3>第七次晚安</h3>
+            <p>母女两代人的城市生活切面，节奏舒缓。28影院私享厅提供六人小场，适合小规模放映与映后交流。</p>
+            <p class="film-sub"><span>推荐影厅：私享小厅</span><span>场次：18:00</span></p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" type="button">♡ 想看 <span class="count">78</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="scifi">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=70" alt="科幻片《静默回路》中实验室内的冷光装置" width="700" height="437" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">科幻</span>
+            <h3>静默回路</h3>
+            <p>关于记忆备份的近未来设定。全片以冷色调为主，28影院激光厅在黑位表现上更干净，推荐选中后排居中座位。</p>
+            <p class="film-sub"><span>推荐影厅：激光标准厅</span><span>场次：13:50</span></p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" type="button">♡ 想看 <span class="count">115</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="filmEmpty" style="display:none;color:var(--ink-2);margin-top:1.2rem;">当前分类下暂无场次，请切换其他标签。</p>
+    </div>
+  </section>
+
+  <section id="halls">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Auditorium</span>
+        <h2>28影院四类影厅，对应不同观影需求</h2>
+        <p>不同题材对放映条件的要求并不相同。28影院把影厅分为四类，选座前先判断片型，通常能明显提升一次观影的整体感受。</p>
+      </div>
+      <div class="hall-list">
+        <article class="hall">
+          <div class="hall-img"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=500&q=70" alt="28影院激光标准厅的宽排距座位区" width="500" height="312" loading="lazy"></div>
+          <div>
+            <h3>激光标准厅</h3>
+            <p>180座左右，4K激光放映，适合绝大多数剧情片、动画片与常规场次。票价处于28影院的中间档，平日白天相对宽松，可选范围大。</p>
+          </div>
+        </article>
+        <article class="hall">
+          <div class="hall-img"><img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=500&q=70" alt="28影院沉浸音效厅的环绕音箱与吸音墙面" width="500" height="312" loading="lazy"></div>
+          <div>
+            <h3>沉浸音效厅</h3>
+            <p>7.1声道环绕，加装顶置声道，厅内混响经过单独调校。科幻、动作与战争题材在此厅的差异最明显，建议提前一天完成选座。</p>
+          </div>
+        </article>
+        <article class="hall">
+          <div class="hall-img"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=500&q=70" alt="28影院巨幕厅的放映机与银幕上方灯具" width="500" height="312" loading="lazy"></div>
+          <div>
+            <h3>巨幕厅</h3>
+            <p>银幕尺寸与后排高差同步放大，适合首映场与需要强临场感的影片。中间三排为黄金区，28影院在线选座时会标注推荐视野范围。</p>
+          </div>
+        </article>
+        <article class="hall">
+          <div class="hall-img"><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=500&q=70" alt="28影院私享小厅中的小规模坐席与柔光" width="500" height="312" loading="lazy"></div>
+          <div>
+            <h3>私享小厅</h3>
+            <p>二十到三十座的小空间，可按整场包场，也可用于映后交流与小众片长期放映。适合家庭观影、朋友聚会和需要安静环境的观众。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="tickets">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Price &amp; Membership</span>
+        <h2>28影院票价结构与会员权益</h2>
+        <p>28影院实行按时段浮动定价，同时保留会员固定折扣与积分兑换。下表为公开参考价，实际以当日场次页面为准；会员储值卡可跨门店使用。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">28影院票价与会员参考表</caption>
+          <thead>
+            <tr><th scope="col">时段</th><th scope="col">激光标准厅</th><th scope="col">沉浸音效厅</th><th scope="col">巨幕厅</th><th scope="col">私享小厅</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>工作日白天</td><td class="price">¥32</td><td class="price">¥45</td><td class="price">¥52</td><td class="price">¥58</td></tr>
+            <tr><td>工作日黄金场</td><td class="price">¥42</td><td class="price">¥58</td><td class="price">¥68</td><td class="price">¥78</td></tr>
+            <tr><td>周末及节假日</td><td class="price">¥48</td><td class="price">¥65</td><td class="price">¥76</td><td class="price">¥88</td></tr>
+            <tr><td>首映与特殊场次</td><td class="price">¥55</td><td class="price">¥72</td><td class="price">¥85</td><td class="price">¥98</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.4rem;">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">会员</span>
+            <h3>储值卡与固定折扣</h3>
+            <p>储值满一定额度后，28影院标准厅票价长期按九折结算，沉浸音效厅与巨幕厅享会员专属价。卡内余额可跨门店通用，退卡按余额计算。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">积分</span>
+            <h3>积分兑换与升级观影</h3>
+            <p>每消费一元累积一分，积分可用于兑换小食套餐、升级影厅或换购热门场次。首映场积分不可兑换，但可使用会员优先选座权益。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">选座</span>
+            <h3>提前三天在线选座</h3>
+            <p>28影院在线选座开放至开映前三天的零点。会员可多保留十五分钟未支付座位，团队场次可致电门店申请连座安排。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Journal</span>
+        <h2>28影院观影资讯与实用贴士</h2>
+        <p>我们持续更新影厅调整、场次变化与观影建议，帮助观众在出发前就把时间和座位安排好。</p>
+      </div>
+      <div class="note-list">
+        <article class="note">
+          <h3>12月场次调整：沉浸音效厅加开夜场</h3>
+          <p>来自12月影讯：28影院沉浸音效厅在工作日新增21:10与22:40两场夜场，主要服务下班后观众的时段需求。夜场结束前会提前提示离场通道，避免散场拥挤。同期激光标准厅白天场次增加，适合需要安静环境的中老年观众。</p>
+        </article>
+        <article class="note">
+          <h3>选座建议：为什么中间三排并不总是最优</h3>
+          <p>在28影院巨幕厅，银幕宽度大于普通厅，视角过近会带来频繁的视线移动。我们建议先看银幕尺寸，再按视野标注选择：巨幕厅后退两排，标准厅保持中间三排，沉浸音效厅则优先选择环绕声场中心位置，也就是从后数第四排附近。</p>
+        </article>
+        <article class="note">
+          <h3>带娃观影的三条经验</h3>
+          <p>动画场次建议选择靠通道的座位，方便中途离场；28影院各厅提供增高坐垫，可在开场前向检票口索取；儿童场次前十五分钟通常有短暂灯光提示，帮助孩子适应黑场。散场后请留意地面台阶，夜场照明会提高一档。</p>
+        </article>
+        <article class="note">
+          <h3>会员储值卡的使用提醒</h3>
+          <p>28影院储值卡可在标准厅、沉浸音效厅与巨幕厅共享余额，但首映场与包场需另行确认。卡片可绑定线上账户，选座时自动抵扣，不必到柜台排队。如遇场次取消，退款将原路返回，通常在两个工作日内到账。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于28影院的常见问答</h2>
+        <p>以下问题来自观众留言与门店咨询，按展开查看详细回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">28影院可以提前多久选座？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>28影院在线选座通常提前三天开放，开映前三天的零点起可查询场次并锁座。会员锁座后保留十五分钟支付时间，超时座位将自动释放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">不同影厅的票价为什么不同？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>28影院的票价与影厅类型、时段和场次属性相关。沉浸音效厅与巨幕厅在设备与声学处理上的投入更高，因此价格高于激光标准厅；工作日白天相对优惠。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员储值卡能否跨门店使用？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。28影院储值卡为连锁通用卡，在营门店均可消费与查询余额。首映场、包场与部分特殊场次需按门店规则另行确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">私享小厅如何预订？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>私享小厅支持整场包场与小规模放映，可通过门店电话或公众号留言申请。预订时请说明人数、时长与是否需要映后交流，工作人员会安排场次空档。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">改签和退票规则是什么？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>开映前一定时间窗口内可申请改签或退票，逾期不再受理。28影院会员的改签次数相对宽松，具体以购票页面的说明为准；因设备原因导致的场次取消，全额退款。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="strip">
+        <h2>选一场好电影，先从选对影厅开始</h2>
+        <p>如果你还不确定该去哪个厅，可以先把片型告诉我们。28影院会按画面、声音与空间三条线索，给出更贴近影片气质的建议。</p>
+        <div class="btn-row" style="justify-content:center;">
+          <button class="btn btn-primary" type="button" id="shareBtn">分享本页</button>
+          <button class="btn btn-ghost" type="button" id="advisorBtn">获取观影建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>28影院</h4>
+        <p>28影院专注放映品质与观影动线设计，以激光放映厅、沉浸音效厅、巨幕厅与私享小厅四类空间，服务不同题材的观影需求。品牌手册与场次公告在公众号同步更新。</p>
+      </div>
+      <div>
+        <h4>快速浏览</h4>
+        <ul>
+          <li><a href="#brand">品牌概览</a></li>
+          <li><a href="#films">热映片单</a></li>
+          <li><a href="#halls">影厅配置</a></li>
+          <li><a href="#tickets">票价与会员</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影服务</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#news">观影资讯</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 28影院 · 品牌官方页面</span>
+      <span>营业时间 09:00—23:30 · 场次以现场公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">观影建议</h3>
+    <p id="modalBody">请根据片型选择影厅：科幻与动作为沉浸音效厅，剧情片为激光标准厅，动画片可优先考虑激光厅的中后排。</p>
+    <button class="close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MovieTheater",
+  "name":"28影院",
+  "alternateName":"28影院连锁",
+  "description":"28影院以激光放映厅、沉浸音效厅、巨幕厅与私享小厅提供观影服务，支持线上选座与会员储值。",
+  "url":"https://www.example.com/28yingyuan",
+  "image":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70",
+  "telephone":"400-028-2828",
+  "priceRange":"¥32-¥98",
+  "openingHours":"Mo-Su 09:00-23:30",
+  "address":{"@type":"PostalAddress","addressCountry":"CN","addressLocality":"全国多城在营门店"},
+  "amenityFeature":[
+    {"@type":"LocationFeatureSpecification","name":"激光放映厅","value":true},
+    {"@type":"LocationFeatureSpecification","name":"沉浸音效厅","value":true},
+    {"@type":"LocationFeatureSpecification","name":"在线选座","value":true},
+    {"@type":"LocationFeatureSpecification","name":"会员储值","value":true}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* Toast */
+  var toast = document.getElementById('toast'), toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索过滤 */
+  var input = document.getElementById('siteSearch');
+  var hint = document.getElementById('searchHint');
+  var searchBtn = document.getElementById('searchBtn');
+  var items = [
+    {name:'星轨回声（科幻 / 沉浸音效厅）', target:'#films'},
+    {name:'长街有雨（剧情 / 激光标准厅）', target:'#films'},
+    {name:'纸灯游记（动画 / 激光标准厅）', target:'#films'},
+    {name:'逆风航道（动作 / 沉浸音效厅）', target:'#films'},
+    {name:'第七次晚安（剧情 / 私享小厅）', target:'#films'},
+    {name:'静默回路（科幻 / 激光标准厅）', target:'#films'},
+    {name:'激光标准厅', target:'#halls'},
+    {name:'沉浸音效厅', target:'#halls'},
+    {name:'巨幕厅', target:'#halls'},
+    {name:'私享小厅', target:'#halls'},
+    {name:'会员储值卡与票价', target:'#tickets'},
+    {name:'提前三天在线选座', target:'#tickets'},
+    {name:'观影资讯与贴士', target:'#news'}
+  ];
+  function renderHint(){
+    var q = input.value.trim().toLowerCase();
+    hint.innerHTML = '';
+    if(!q) { hint.classList.remove('show'); return; }
+    var res = items.filter(function(it){ return it.name.toLowerCase().indexOf(q) > -1; }).slice(0,6);
+    if(!res.length){
+      var li = document.createElement('li');
+      li.textContent = '未找到“' + input.value.trim() + '”，试试影片名或影厅名';
+      hint.appendChild(li);
+    } else {
+      res.forEach(function(it){
+        var li = document.createElement('li');
+        var a = document.createElement('a');
+        a.href = it.target;
+        a.textContent = it.name;
+        a.style.color = 'inherit';
+        li.appendChild(a);
+        hint.appendChild(li);
+      });
+    }
+    hint.classList.add('show');
+  }
+  input.addEventListener('input', renderHint);
+  input.addEventListener('focus', renderHint);
+  searchBtn.addEventListener('click', function(){
+    var q = input.value.trim();
+    if(!q){ showToast('请输入影片名或影厅名'); return; }
+    renderHint();
+    showToast('已为你定位“' + q + '”相关内容');
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')) hint.classList.remove('show');
+  });
+
+  /* 类型筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#filmGrid .card');
+  var empty = document.getElementById('filmEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.dataset.filter, shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.dataset.type === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      empty.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var num = parseInt(countEl.textContent, 10);
+      if(btn.classList.toggle('on')){
+        countEl.textContent = num + 1;
+        btn.innerHTML = '♥ 已想看 <span class="count">' + (num + 1) + '</span>';
+      } else {
+        btn.innerHTML = '♡ 想看 <span class="count">' + (num - 1) + '</span>';
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('on')){
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，可在会员账户查看');
+      } else {
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalBody = document.getElementById('modalBody');
+  document.getElementById('advisorBtn').addEventListener('click', function(){
+    modalBody.textContent = '28影院的选厅逻辑：科幻与动作优先沉浸音效厅，剧情与动画优先激光标准厅，时长超过两小时或想包场时可选私享小厅。记得提前三天完成在线选座，中间三排并非所有影厅的黄金区。';
+    mask.classList.add('show');
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var link = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('链接已复制，可分享给同行的朋友');
+      }).catch(function(){ showToast('已生成分享提示：请手动复制地址栏链接'); });
+    } else {
+      showToast('已生成分享提示：请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){ mask.classList.remove('show'); });
+  mask.addEventListener('click', function(e){ if(e.target === mask) mask.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
