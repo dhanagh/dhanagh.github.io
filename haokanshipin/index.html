@@ -1,0 +1,1114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好看视频网页版_在线观看视频_电脑网页版百度好看视频</title>
+<meta name="description" content="好看视频网页版官方入口介绍，讲解电脑端在线观看短视频的方法、画质调节、收藏点赞与搜索筛选功能，帮助你无需下载即可流畅刷好看视频。">
+<meta name="keywords" content="好看视频网页版,百度好看视频网页版,好看视频在线观看,好看视频电脑版">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.haokanweb.example/">
+<meta property="og:title" content="好看视频网页版_在线观看视频_电脑网页版百度好看视频">
+<meta property="og:description" content="好看视频网页版使用指南：电脑端在线观看、搜索筛选、收藏点赞、清晰度调节与常见问题解答。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6bff;
+  --brand-dark:#1c46b8;
+  --brand-soft:#e7efff;
+  --accent:#ff7a3d;
+  --accent-soft:#fff0e6;
+  --ink:#131a2a;
+  --ink-2:#3c4761;
+  --ink-3:#6b7690;
+  --line:#dfe5f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,40,90,.09);
+  --shadow-hover:0 18px 44px rgba(24,40,90,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+ul{padding-left:1.2em}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;
+  padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.16rem;letter-spacing:.4px;
+  color:var(--ink);white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#68a0ff);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(47,107,255,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid #cfdcff;color:var(--brand-dark);
+  border-radius:10px;padding:.42rem .7rem;font-size:.9rem;font-weight:600;cursor:pointer;
+}
+.main-nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.main-nav a{
+  padding:.45rem .72rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 460px at 12% -10%,rgba(47,107,255,.18),transparent 60%),
+    radial-gradient(700px 420px at 92% 8%,rgba(255,122,61,.16),transparent 62%),
+    linear-gradient(180deg,#ffffff,#f2f6ff);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;padding:3.2rem 1.2rem 3rem;
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid #d8e2ff;color:var(--brand-dark);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  box-shadow:0 4px 14px rgba(47,107,255,.12);
+}
+.hero h1{
+  font-size:clamp(1.75rem,3.6vw,2.7rem);
+  line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:.3px;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{color:var(--ink-2);font-size:1.02rem;max-width:34rem;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(47,107,255,.32)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c9d8ff}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;padding-top:.4rem}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.3}
+.stat span{font-size:.84rem;color:var(--ink-3)}
+.hero-visual{
+  background:linear-gradient(150deg,#1a2a58,#2f6bff 58%,#6ba0ff);
+  border-radius:22px;padding:1.05rem;box-shadow:var(--shadow-hover);
+}
+.player-shell{background:#0e1730;border-radius:14px;overflow:hidden;position:relative}
+.player-screen{
+  position:relative;aspect-ratio:16/9;
+  background:linear-gradient(135deg,#22407f,#3f6fd6);
+  display:grid;place-items:center;color:#fff;text-align:center;padding:1rem;
+}
+.player-screen::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 70% 20%,rgba(255,255,255,.22),transparent 55%);
+}
+.play-pill{
+  position:relative;z-index:2;width:64px;height:64px;border-radius:50%;
+  background:rgba(255,255,255,.94);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1.5rem;font-weight:800;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);cursor:pointer;border:0;transition:.22s;
+}
+.play-pill:hover{transform:scale(1.08)}
+.player-screen .cap{position:absolute;bottom:.7rem;left:.8rem;z-index:2;font-size:.8rem;opacity:.9}
+.player-bar{
+  display:flex;align-items:center;gap:.6rem;padding:.6rem .8rem;background:#0b1226;color:#cbd5f5;font-size:.78rem;
+}
+.player-bar .track{flex:1;height:5px;border-radius:99px;background:#27335a;overflow:hidden}
+.player-bar .track i{display:block;height:100%;width:38%;border-radius:99px;background:linear-gradient(90deg,#5b8bff,#9ec0ff)}
+.chip{
+  display:inline-block;padding:.15rem .55rem;border-radius:6px;background:#1d2a4d;color:#a9bdf0;font-size:.72rem;
+}
+
+/* ---------- Section common ---------- */
+.section{max-width:1200px;margin:0 auto;padding:3.4rem 1.2rem}
+.section-head{max-width:46rem;margin-bottom:1.9rem}
+.section-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:1.2px;text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.35;margin:.35rem 0 .7rem;
+}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* ---------- Feature grid ---------- */
+.grid-features{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c8d8ff}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.15rem;margin-bottom:.85rem;
+}
+.card h3{font-size:1.05rem;margin:0 0 .5rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- Filterable topics ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem;align-items:center}
+.search-wrap{position:relative;flex:1;min-width:220px}
+.search-wrap input{
+  width:100%;padding:.68rem 1rem .68rem 2.4rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);transition:.2s;
+}
+.search-wrap input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,107,255,.14);outline:none}
+.search-wrap .magnifier{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--ink-3)}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.5rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{border-color:#b9ccff;color:var(--brand-dark);background:#f4f8ff}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 8px 18px rgba(47,107,255,.28)}
+.topic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.topic{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.topic:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.topic .thumb{position:relative;aspect-ratio:16/9;background:#dfe7fb;overflow:hidden}
+.topic .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.topic:hover .thumb img{transform:scale(1.06)}
+.topic .dur{
+  position:absolute;right:.5rem;bottom:.5rem;background:rgba(10,18,40,.78);color:#fff;
+  font-size:.74rem;padding:.1rem .45rem;border-radius:6px;
+}
+.topic-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.topic-body h3{font-size:1rem;margin:0 0 .45rem;line-height:1.45}
+.topic-body p{margin:0 0 .8rem;color:var(--ink-2);font-size:.9rem;flex:1}
+.topic-tags{display:flex;gap:.35rem;flex-wrap:wrap;margin-bottom:.85rem}
+.topic-tags span{background:var(--accent-soft);color:#b8531f;font-size:.74rem;padding:.12rem .5rem;border-radius:6px;font-weight:600}
+.topic-actions{display:flex;gap:.5rem;align-items:center}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.34rem .66rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;font-weight:600;transition:.2s;
+}
+.mini-btn:hover{border-color:#b9ccff;color:var(--brand-dark);background:#f4f8ff}
+.mini-btn.on{background:var(--accent-soft);border-color:#ffd0b3;color:#b8531f}
+.mini-btn.liked{background:var(--brand-soft);border-color:#bfd2ff;color:var(--brand-dark)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;font-size:.95rem;
+}
+
+/* ---------- Steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.05rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;position:relative;
+  transition:.25s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.95rem;margin-bottom:.8rem;
+}
+.step h3{font-size:1rem;margin:0 0 .45rem}
+.step p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* ---------- Video showcase ---------- */
+.showcase{background:linear-gradient(180deg,#ffffff,#f0f5ff);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.showcase-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:1.4rem}
+.featured{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+}
+.featured-media{position:relative;aspect-ratio:16/9;background:#c9d8fb}
+.featured-media img{width:100%;height:100%;object-fit:cover}
+.featured-media .ribbon{
+  position:absolute;top:.85rem;left:.85rem;background:var(--accent);color:#fff;
+  font-size:.78rem;font-weight:700;padding:.22rem .65rem;border-radius:8px;
+}
+.featured-media .play-overlay{
+  position:absolute;inset:0;display:grid;place-items:center;
+  background:linear-gradient(180deg,rgba(10,18,40,.05),rgba(10,18,40,.45));
+  cursor:pointer;border:0;width:100%;
+}
+.featured-media .play-overlay span{
+  width:66px;height:66px;border-radius:50%;background:rgba(255,255,255,.94);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1.5rem;font-weight:800;transition:.22s;
+}
+.featured-media .play-overlay:hover span{transform:scale(1.1)}
+.featured-body{padding:1.25rem 1.35rem 1.4rem}
+.featured-body h3{font-size:1.18rem;margin:0 0 .55rem}
+.featured-body p{color:var(--ink-2);font-size:.94rem;margin:0 0 1rem}
+.fact-list{display:grid;grid-template-columns:1fr 1fr;gap:.6rem 1rem;font-size:.9rem;color:var(--ink-2);margin-bottom:1.1rem}
+.fact-list li{margin:0}
+.side-panel{display:flex;flex-direction:column;gap:1rem}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);
+}
+.panel h3{font-size:1rem;margin:0 0 .8rem}
+.panel ul{margin:0;padding-left:1.1em;color:var(--ink-2);font-size:.92rem}
+.panel li{margin-bottom:.5rem}
+.rank-list{list-style:none;padding:0;margin:0;counter-reset:rank}
+.rank-list li{
+  display:flex;gap:.7rem;align-items:flex-start;padding:.6rem 0;border-bottom:1px dashed var(--line);
+  font-size:.92rem;color:var(--ink-2);
+}
+.rank-list li:last-child{border-bottom:0;padding-bottom:0}
+.rank-list li::before{
+  counter-increment:rank;content:counter(rank);
+  flex:0 0 24px;height:24px;border-radius:7px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.75rem;max-width:56rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s}
+.faq.open{border-color:#bcd0ff;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.99rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q .plus{
+  flex:0 0 26px;height:26px;border-radius:8px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;transition:.25s;font-size:1rem;
+}
+.faq.open .plus{background:var(--brand);color:#fff;transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq.open .faq-a{max-height:520px}
+.faq-a p{margin:0;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+
+/* ---------- Article / long copy ---------- */
+.article-wrap{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.article{max-width:900px;margin:0 auto;padding:3.4rem 1.2rem}
+.article h2{font-size:clamp(1.3rem,2.4vw,1.8rem);margin:0 0 1rem}
+.article h3{font-size:1.08rem;margin:1.8rem 0 .55rem;color:var(--brand-dark)}
+.article p{color:var(--ink-2);margin:0 0 1rem}
+.article blockquote{
+  margin:1.4rem 0;padding:1rem 1.2rem;border-left:4px solid var(--brand);
+  background:#f5f8ff;border-radius:0 12px 12px 0;color:var(--ink-2);font-size:.95rem;
+}
+.note-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.4rem 0}
+.note{
+  background:#f6f9ff;border:1px solid #dde7ff;border-radius:14px;padding:1.05rem;
+}
+.note strong{display:block;color:var(--brand-dark);margin-bottom:.35rem;font-size:.96rem}
+.note span{color:var(--ink-2);font-size:.9rem}
+
+/* ---------- CTA strip ---------- */
+.cta{
+  max-width:1200px;margin:0 auto;padding:0 1.2rem 3.4rem;
+}
+.cta-inner{
+  background:linear-gradient(135deg,#1d3a8a,#2f6bff 60%,#6ba3ff);
+  border-radius:22px;padding:2.4rem 2rem;color:#fff;text-align:center;
+  box-shadow:0 20px 46px rgba(31,66,160,.3);
+}
+.cta-inner h2{font-size:clamp(1.3rem,2.6vw,1.9rem);margin:0 0 .7rem}
+.cta-inner p{max-width:44rem;margin:0 auto 1.5rem;color:#dce7ff;font-size:.96rem}
+.cta-buttons{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
+.cta-inner .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 10px 24px rgba(0,0,0,.2)}
+.cta-inner .btn-primary:hover{background:#eaf1ff;color:var(--brand-dark)}
+.cta-inner .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.45)}
+.cta-inner .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#131d38;color:#b9c6e4;padding:2.6rem 1.2rem 1.6rem}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0 0 .65rem;color:#a8b8db}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem}
+.site-footer a{color:#c5d3f0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  max-width:1200px;margin:1.8rem auto 0;padding-top:1.1rem;border-top:1px solid #253255;
+  font-size:.82rem;color:#8595ba;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ---------- Floating controls ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 12px 26px rgba(47,107,255,.4);opacity:0;pointer-events:none;transition:.28s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,16px);
+  background:#131d38;color:#fff;padding:.75rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 14px 34px rgba(10,18,40,.4);opacity:0;pointer-events:none;transition:.28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding-top:2.4rem}
+  .hero-visual{order:-1;max-width:640px;width:100%;margin:0 auto}
+  .grid-features{grid-template-columns:repeat(2,1fr)}
+  .topic-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .showcase-grid{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.7rem 1.1rem;
+    flex-direction:column;align-items:stretch;gap:.25rem;
+    box-shadow:0 16px 30px rgba(24,40,90,.12);
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.65rem .7rem;font-size:.97rem}
+  .site-header{position:sticky}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .section{padding:2.6rem 1rem}
+  .grid-features,.topic-grid,.steps,.note-grid{grid-template-columns:1fr}
+  .fact-list{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .cta-inner{padding:1.9rem 1.15rem}
+  .footer-inner{grid-template-columns:1fr;gap:1.4rem}
+  .footer-bottom{flex-direction:column}
+  .article{padding:2.6rem 1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="好看视频网页版 首页">
+      <span class="logo-mark" aria-hidden="true">好</span>
+      <span>好看视频网页版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#features" class="active">核心功能</a>
+      <a href="#topics">热门内容</a>
+      <a href="#steps">使用步骤</a>
+      <a href="#showcase">精选推荐</a>
+      <a href="#faq">常见问题</a>
+      <a href="#guide">使用指南</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-badge">◇ 浏览器直接打开，无需安装客户端</span>
+        <h1 id="hero-title">好看视频网页版：在电脑上<em>在线观看</em>短视频的轻量选择</h1>
+        <p class="hero-lead">
+          好看视频网页版把移动端的内容搬进浏览器。打开即看、边看边搜、随手收藏点赞，
+          是每天在电脑前工作、学习的人想快速刷几条视频时最省事的入口。下面从功能、内容、步骤和常见问题四个方向，
+          把好看视频网页版的使用要点讲清楚。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#features">查看功能说明</a>
+          <a class="btn btn-ghost" href="#guide">阅读完整指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>0 安装</strong><span>打开浏览器即可访问</span></div>
+          <div class="stat"><strong>1080P</strong><span>支持清晰度自由切换</span></div>
+          <div class="stat"><strong>12 专区</strong><span>按兴趣分类筛选内容</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="player-shell">
+          <div class="player-screen">
+            <button class="play-pill" type="button" tabindex="-1">▶</button>
+            <span class="cap">好看视频网页版 · 播放界面示意</span>
+          </div>
+          <div class="player-bar">
+            <span class="chip">自动</span>
+            <div class="track"><i></i></div>
+            <span>02:41</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features" aria-labelledby="features-title">
+    <div class="section-head">
+      <span class="kicker">Core Features</span>
+      <h2 id="features-title">好看视频网页版能做哪些事</h2>
+      <p>网页版并不是移动端的缩小版，它围绕“大屏、键鼠、长时间停留”重新组织了交互。下面六项是日常使用频率最高的能力。</p>
+    </div>
+    <div class="grid-features">
+      <article class="card">
+        <div class="ico" aria-hidden="true">▶</div>
+        <h3>免安装即开即播</h3>
+        <p>在 Chrome、Edge、Firefox、Safari 等主流浏览器的地址栏输入网址即可进入好看视频网页版，不需要下载安装包，也不占用本地磁盘空间。临时借用他人电脑时，看完关闭标签页即可。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">⌕</div>
+        <h3>顶部搜索与实时筛选</h3>
+        <p>搜索框支持关键词、作者名和专栏名混合检索，输入过程中结果会随字词变化即时刷新。配合右侧的标签筛选，把宽泛的兴趣范围收窄成可看的一列清单。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">♡</div>
+        <h3>点赞与收藏双向反馈</h3>
+        <p>每张内容卡片右下角都有点赞与收藏入口。点赞后数字立刻加一、按钮转为高亮态；收藏则在按钮上留下橙色标记，方便下次回来继续看，无需翻找浏览历史。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">⤢</div>
+        <h3>播放器与清晰度自由调节</h3>
+        <p>播放页提供播放/暂停、进度拖动、倍速、画中画与全屏按钮。清晰度会根据当前网络自动匹配，也可以手动锁定 1080P 或降到 480P，在办公室网络下更省带宽。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">⌨</div>
+        <h3>键鼠友好操作</h3>
+        <p>空格键播放暂停、方向键快进快退、F 键全屏，这些符合视频网站习惯的快捷键在好看视频网页版中同样可用。鼠标悬停卡片会出现轻微上浮动效，便于快速定位目标。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">☰</div>
+        <h3>移动端自适应布局</h3>
+        <p>网页版采用流式布局与媒体查询，窄屏下自动切换为单列卡片、导航折叠为抽屉式菜单，图片按容器等比缩放不溢出，手机和会议室大屏都能正常浏览。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Topics with real filtering -->
+  <section class="section" id="topics" aria-labelledby="topics-title">
+    <div class="section-head">
+      <span class="kicker">Browse &amp; Filter</span>
+      <h2 id="topics-title">好看视频网页版热门内容专区</h2>
+      <p>用好搜索框和标签组合，可以快速找到想看的内容。试试输入“剪辑”“生活”“短剧”这样的词，或者点一下标签筛选。</p>
+    </div>
+
+    <div class="filter-bar">
+      <div class="search-wrap">
+        <span class="magnifier" aria-hidden="true">⌕</span>
+        <input type="search" id="topicSearch" placeholder="搜索专区内容，如：剪辑 / 生活 / 短剧" aria-label="搜索内容专区">
+      </div>
+      <div role="group" aria-label="标签筛选">
+        <button class="tag-btn active" data-tag="all" type="button">全部</button>
+        <button class="tag-btn" data-tag="影视" type="button">影视</button>
+        <button class="tag-btn" data-tag="生活" type="button">生活</button>
+        <button class="tag-btn" data-tag="知识" type="button">知识</button>
+        <button class="tag-btn" data-tag="短剧" type="button">短剧</button>
+        <button class="tag-btn" data-tag="教程" type="button">教程</button>
+      </div>
+    </div>
+
+    <div class="topic-grid" id="topicGrid">
+      <article class="topic" data-tag="影视" data-keywords="影视 剪辑 解说 生成器 电影">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="好看视频网页版影视解说专区，屏幕前浏览电影剪辑内容" loading="lazy" width="800" height="450">
+          <span class="dur">12:08</span>
+        </div>
+        <div class="topic-body">
+          <h3>影视解说：三分钟看完一部片</h3>
+          <p>好看视频网页版的影视解说专区把长片压缩成高信息密度的短片，适合午休或通勤前的碎片时间。网页端列表支持按更新时间和热度切换排序。</p>
+          <div class="topic-tags"><span>影视</span><span>解说</span></div>
+          <div class="topic-actions">
+            <button class="mini-btn like-btn" type="button" data-count="1284">♡ 1284</button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="topic" data-tag="生活" data-keywords="生活 美食 旅行 家居 记录 好看视频">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=70" alt="好看视频网页版生活类短视频，桌面上的家常美食摆盘" loading="lazy" width="800" height="450">
+          <span class="dur">08:36</span>
+        </div>
+        <div class="topic-body">
+          <h3>生活记录：一个人也要好好吃饭</h3>
+          <p>生活区内容以厨房、旅行、家居整理为主，画面节奏舒缓。用好看视频网页版在大屏上观看时，评论区可以展开，边看边看网友的真实反馈。</p>
+          <div class="topic-tags"><span>生活</span><span>美食</span></div>
+          <div class="topic-actions">
+            <button class="mini-btn like-btn" type="button" data-count="962">♡ 962</button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="topic" data-tag="知识" data-keywords="知识 科普 学习 讲解 好看视频网页版">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="好看视频网页版知识科普专区，多人围坐讨论学习内容" loading="lazy" width="800" height="450">
+          <span class="dur">15:22</span>
+        </div>
+        <div class="topic-body">
+          <h3>知识科普：把难懂的概念讲明白</h3>
+          <p>知识区的创作者习惯用动画和板书讲清一个具体问题。网页版的倍速和字幕开关组合使用，适合做笔记时反复回看关键段落。</p>
+          <div class="topic-tags"><span>知识</span><span>科普</span></div>
+          <div class="topic-actions">
+            <button class="mini-btn like-btn" type="button" data-count="1540">♡ 1540</button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="topic" data-tag="短剧" data-keywords="短剧 竖屏 剧情 连载 好看视频">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="好看视频网页版短剧专区，影院银幕前的观影画面" loading="lazy" width="800" height="450">
+          <span class="dur">04:15</span>
+        </div>
+        <div class="topic-body">
+          <h3>竖屏短剧：连更不断的剧情</h3>
+          <p>短剧区按剧集顺序排列，一集接一集自动播放。网页端会把剧集列表放在播放器右侧，鼠标移上去即可切换，不必返回首页重新寻找。</p>
+          <div class="topic-tags"><span>短剧</span><span>剧情</span></div>
+          <div class="topic-actions">
+            <button class="mini-btn like-btn" type="button" data-count="2103">♡ 2103</button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="topic" data-tag="教程" data-keywords="教程 剪辑 拍摄 工具 好看视频网页版">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="好看视频网页版教程专区，剪辑软件时间线界面" loading="lazy" width="800" height="450">
+          <span class="dur">10:47</span>
+        </div>
+        <div class="topic-body">
+          <h3>视频教程：从拍摄到出片的完整链路</h3>
+          <p>教程区覆盖素材整理、剪辑节奏、字幕压制与封面设计。网页版支持收藏单条视频，把一套系列教程放进同一个收藏列表里集中回看。</p>
+          <div class="topic-tags"><span>教程</span><span>剪辑</span></div>
+          <div class="topic-actions">
+            <button class="mini-btn like-btn" type="button" data-count="735">♡ 735</button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="topic" data-tag="影视" data-keywords="影视 音乐 舞台 直播 好看视频网页版">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="好看视频网页版音乐现场内容，灯光下的舞台演出" loading="lazy" width="800" height="450">
+          <span class="dur">06:52</span>
+        </div>
+        <div class="topic-body">
+          <h3>音乐现场：把氛围感留在大屏上</h3>
+          <p>音乐现场类内容画质要求较高，建议在好看视频网页版中手动锁定 1080P 并开启全屏，配合外接音箱效果更完整；网络不稳时可先降到 720P。</p>
+          <div class="topic-tags"><span>影视</span><span>音乐</span></div>
+          <div class="topic-actions">
+            <button class="mini-btn like-btn" type="button" data-count="1188">♡ 1188</button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section class="section" id="steps" aria-labelledby="steps-title">
+    <div class="section-head">
+      <span class="kicker">How to Start</span>
+      <h2 id="steps-title">四步开始使用好看视频网页版</h2>
+      <p>第一次接触网页版的话，按下面四步走，五分钟内就能顺畅看完第一条视频。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>打开浏览器访问</h3>
+        <p>在电脑上启动任意现代浏览器，地址栏输入好看视频网页版网址并回车。建议把首页加入书签，下次一键直达，省去反复输入。</p>
+      </article>
+      <article class="step">
+        <h3>搜索或浏览专区</h3>
+        <p>首页顶部就是搜索入口，也可以直接下滑浏览推荐专区。点击标签可按影视、生活、知识、短剧、教程等方向筛选内容。</p>
+      </article>
+      <article class="step">
+        <h3>点开即可观看</h3>
+        <p>点击任意卡片进入播放页，播放器默认自动匹配清晰度。需要全屏时按 F 键，需要快进快退时用左右方向键，操作与常见视频站点一致。</p>
+      </article>
+      <article class="step">
+        <h3>点赞收藏留痕</h3>
+        <p>看到喜欢的内容就顺手点赞，数字会立即变化；需要之后回看的点收藏，按钮转为橙色标记，便于从收藏列表快速找回。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Showcase -->
+  <section class="showcase" id="showcase" aria-labelledby="showcase-title">
+    <div class="section">
+      <div class="section-head">
+        <span class="kicker">Editor Picks</span>
+        <h2 id="showcase-title">本周精选：好看视频网页版值得停留的内容</h2>
+        <p>以下推荐按电脑端观看体验挑选，画质、时长与信息密度都更适合大屏。内容每周更新，可结合收藏功能建立自己的观看清单。</p>
+      </div>
+
+      <div class="showcase-grid">
+        <article class="featured">
+          <div class="featured-media">
+            <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1000&q=70" alt="好看视频网页版精选推荐封面，城市夜景与视频播放场景" loading="lazy" width="1000" height="562">
+            <span class="ribbon">本周头条</span>
+            <button class="play-overlay" id="featuredPlay" type="button" aria-label="播放精选视频"><span>▶</span></button>
+          </div>
+          <div class="featured-body">
+            <h3>城市夜景延时摄影：用十分钟走完一条街的十二小时</h3>
+            <p>
+              这条时长 10 分钟的延时短片，把一条街道从清晨到深夜的变化压缩在同一画面里。
+              观看时建议切到全屏，并把清晰度手动锁定在 1080P，路过的车流与店铺灯光在电脑屏幕上层次分明。
+              好看视频网页版的播放器支持逐帧拖动，想看清某一瞬间的构图时可以直接停在那一帧。
+            </p>
+            <ul class="fact-list">
+              <li>时长：10:12</li>
+              <li>画质：1080P</li>
+              <li>分类：生活 · 摄影</li>
+              <li>推荐设备：桌面浏览器</li>
+            </ul>
+            <div class="topic-actions">
+              <button class="mini-btn like-btn" type="button" data-count="3240">♡ 3240</button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn" id="copyLink" type="button">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <aside class="side-panel">
+          <div class="panel">
+            <h3>本周排行榜</h3>
+            <ol class="rank-list">
+              <li>延时摄影里的城市十二小时</li>
+              <li>三位剪辑师聊节奏的取舍</li>
+              <li>家庭厨房的一周备餐记录</li>
+              <li>竖屏短剧第三季第 18 集</li>
+              <li>十分钟搞懂常见镜头语言</li>
+            </ol>
+          </div>
+          <div class="panel">
+            <h3>电脑端观看小建议</h3>
+            <ul>
+              <li>窗口宽度小于 900px 时，建议全屏观看以留出更大的画面区域。</li>
+              <li>使用有线网络或 5GHz 无线网络，高清播放更稳定。</li>
+              <li>长时间观看请每小时休息 5 分钟，眼距保持一臂左右。</li>
+              <li>如需边看边记录，可在播放器窗口右侧留出一半屏幕写笔记。</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faq-title">好看视频网页版常见问题</h2>
+      <p>下面整理的是使用网页版时最常被问到的六个问题，点击标题即可展开答案。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq">
+        <button class="faq-q" type="button" aria-expanded="false">好看视频网页版需要下载安装吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不需要。好看视频网页版是纯浏览器访问的形态，打开网址即用，不产生安装包，也不长期占用本地空间。清理浏览器缓存后再次访问重新加载即可，不影响账号数据。</p></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" type="button" aria-expanded="false">网页版和移动端的内容一样吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>主体内容一致，推荐排序会按观看场景做差异处理。电脑端更偏向横屏、时长偏中等的解说与教程内容，移动端则更偏向竖屏短视频与剧情片段，两者可以在同一账号下互通收藏。</p></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" type="button" aria-expanded="false">视频卡顿或者加载慢怎么办？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>先在播放器里把清晰度从 1080P 降到 720P 或 480P，再观察是否恢复流畅；如果仍然卡顿，可切换浏览器或关闭占用带宽的其他标签页。网页版会自动根据网络情况从低到高逐级切换清晰度。</p></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" type="button" aria-expanded="false">如何把网页版添加到桌面或书签？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在 Chrome 和 Edge 中可按 Ctrl+D（macOS 为 Command+D）加入书签；也可以选择“安装为应用”把网页版固定成独立的桌面窗口，看起来和客户端几乎一致，但仍然保留网页版的免更新特性。</p></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" type="button" aria-expanded="false">点赞和收藏的数据保存在哪里？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>登录状态下保存在账号中，换设备访问仍然可见；未登录时保存在当前浏览器的本地存储里，清除站点数据会一并清空。建议有长期收藏需求的用户登录后再操作。</p></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" type="button" aria-expanded="false">网页版支持倍速和画中画吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>支持。播放器提供 0.75 倍到 2 倍之间的常用倍速档位，知识类和教程类内容可以开到 1.5 倍；画中画按钮可以把画面缩到右下角小窗，方便在处理其他工作时接着看。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Long-form guide -->
+  <section class="article-wrap" id="guide" aria-labelledby="guide-title">
+    <article class="article">
+      <h2 id="guide-title">好看视频网页版使用指南：从打开到长期顺手</h2>
+
+      <p>
+        很多人第一次接触好看视频网页版，是在办公室的电脑前，被人推荐了一个链接，点开后发现不用装任何东西就能播放。
+        但也有人停留在“能看”这一步，没有用上筛选、收藏和倍速这些真正省时间的功能。
+        这篇指南按照使用路径讲一遍，帮你在几分钟内把网页版变成一个顺手的日常工具。
+      </p>
+
+      <h3>为什么优先考虑网页版</h3>
+      <p>
+        硬盘空间紧张、公司电脑不允许安装第三方软件、临时换台电脑访问，这些场景都会让网页版显得格外实用。
+        好看视频网页版把播放器、搜索、筛选、收藏都放进了浏览器标签页里，页面采用流式布局与弹性图片，
+        不同分辨率的屏幕都能保持正常比例；小屏设备上导航会折叠成菜单按钮，避免占用过多横向空间。
+      </p>
+
+      <blockquote>
+        判断一个网页版视频站点好不好用，关键看三件事：打开快不快、找得到找不到、看完能不能留住痕迹。
+        好看视频网页版在这三件事上都有对应的设计。
+      </blockquote>
+
+      <h3>搜索与筛选的具体用法</h3>
+      <p>
+        网页版的搜索框位于内容区顶部，支持关键词、创作者名和分区名混合输入。输入过程中列表会实时刷新，
+        不需要按下回车；如果只是想随意逛逛，可以清空输入框，直接点下面的标签按钮。
+        标签之间的组合是有意义的：比如先选“教程”，再输入“剪辑”，结果就会收束到与剪辑操作相关的教学视频。
+      </p>
+      <p>
+        找不到合适内容时，换一个更具体的关键词往往比反复翻页更有效。
+        “城市夜景”“竖屏短剧”“镜头语言”这类词组，比“视频”“好看的”更能命中具体分区。
+        网页版的筛选是前端即时完成的，切换标签不会有整页刷新，浏览体验更连贯。
+      </p>
+
+      <h3>播放器的常用操作</h3>
+      <p>
+        进入播放页后，播放器底部会显示进度条与清晰度入口。点击画面中央可以暂停或继续，拖动进度条可以跳到指定位置。
+        键盘操作也做了对应：空格键控制播放，左右方向键快进或快退数秒，F 键切换全屏，Esc 退出全屏。
+        需要一边看一边做别的事时，点画中画按钮把画面缩成小窗，拖到屏幕角落即可。
+      </p>
+      <p>
+        清晰度并非越高越好。会议室投屏时，1080P 更清楚；个人笔记本在共享网络下，锁定 720P 往往更流畅。
+        网页版会根据当前网络状况自动匹配，但如果你的网络环境比较固定，手动锁定一个档位反而更省心。
+      </p>
+
+      <h3>收藏与回看</h3>
+      <p>
+        看到想留着的内容，点一下卡片上的收藏按钮，图标从空心星变成橙色标记，下次打开就能在收藏列表里找到。
+        点赞按钮则用来表达态度，点击后数字立即加一、按钮转为高亮状态，取消再点一次即可恢复原值。
+        两套机制互不冲突：点赞是即时的，收藏是长期的。
+      </p>
+
+      <div class="note-grid">
+        <div class="note">
+          <strong>建议一：按主题建清单</strong>
+          <span>把同一系列教程集中收藏，比零散收藏更容易形成可复用的知识结构。</span>
+        </div>
+        <div class="note">
+          <strong>建议二：善用倍速</strong>
+          <span>讲解类内容 1.25 至 1.5 倍速通常不影响理解，能明显压缩观看时间。</span>
+        </div>
+        <div class="note">
+          <strong>建议三：固定窗口宽度</strong>
+          <span>浏览器窗口保持在 1000px 以上，信息区与播放区并排显示，浏览效率更高。</span>
+        </div>
+        <div class="note">
+          <strong>建议四：优先有线网络</strong>
+          <span>高清播放对带宽敏感，网线或 5GHz 无线比 2.4GHz 更稳定。</span>
+        </div>
+      </div>
+
+      <h3>适配不同屏幕的浏览体验</h3>
+      <p>
+        好看视频网页版在布局上做了多级断点：桌面宽屏下内容以三列卡片排布，中等宽度改为两列，
+        手机宽度则收成单列并把导航收进折叠菜单。图片统一设置了最大宽度与自动高度，不会撑破卡片；
+        文字使用相对单位排版，缩放浏览器字号时行距与间距会等比变化，阅读体验不会错乱。
+      </p>
+      <p>
+        如果在手机上访问，建议横屏观看横向内容；如果是竖屏短剧，保持竖屏体验更接近原生应用的播放方式。
+        网页版不会强制锁定方向，交给用户自己判断即可。
+      </p>
+
+      <h3>内容质量的判断标准</h3>
+      <p>
+        好看视频网页版的分区里内容数量多，快速判断一条视频值不值得看完，可以看三个信号：
+        封面与标题是否一致、前十五秒是否直接给出主题、评论区是否在讨论内容本身而不是互相争吵。
+        网页版的评论区支持展开，先扫一眼高赞评论，往往比看完整条视频更快判断价值。
+      </p>
+      <p>
+        对于知识类内容，可以优先看那些把结论放在开头、再展开论证的视频；
+        对于生活记录类，画面稳定性与收音质量比剪辑花哨更重要；
+        对于剧情短剧，则可以直接看剧集列表的更新连续性来判断是否值得追。
+      </p>
+
+      <h2>写在最后</h2>
+      <p>
+        好看视频网页版的价值在于“轻”。你不用为一次观看去下载安装，不用背负长期占用的体积，
+        打开浏览器、输入关键词、点开想看的视频，整个过程不超过半分钟。
+        把搜索、筛选、收藏、倍速这几项功能用熟之后，网页版完全可以承担日常的碎片化观看需求。
+      </p>
+      <p>
+        如果遇到看不清、卡顿或找不到内容的情况，先回到常见问题区看看，多数问题都能在两步之内解决。
+        内容每周更新，建议把本页加入书签，方便随时回来查阅使用要点。
+      </p>
+    </article>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta">
+    <div class="cta-inner">
+      <h2>现在就在浏览器里打开好看视频网页版</h2>
+      <p>免安装、免配置，电脑端在线观看更顺手。把这页收藏起来，下次需要时直接回来对照使用。</p>
+      <div class="cta-buttons">
+        <a class="btn btn-primary" href="#top">回到页面顶部</a>
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>好看视频网页版</h3>
+      <p>专注浏览器端的轻量观看体验，讲清在线观看短视频的方法与技巧。页面内容为使用说明与栏目介绍，持续更新。</p>
+      <p>关键词：好看视频网页版 · 百度好看视频网页版 · 好看视频在线观看</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#topics">热门内容专区</a></li>
+        <li><a href="#steps">使用步骤</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>使用提示</h3>
+      <ul>
+        <li><a href="#guide">浏览体验优化建议</a></li>
+        <li><a href="#showcase">本周精选内容</a></li>
+        <li><a href="#faq">播放与清晰度问题</a></li>
+        <li><a href="#top">返回顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 好看视频网页版使用指南 · 页面更新于 2026 年 12 月 3 日</span>
+    <span>本站为使用说明页面，播放内容请以官方站点为准</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.haokanweb.example/#website",
+      "name":"好看视频网页版",
+      "alternateName":"百度好看视频网页版",
+      "url":"https://www.haokanweb.example/",
+      "description":"好看视频网页版使用指南，讲解电脑端在线观看视频的方法、筛选收藏功能与常见问题。",
+      "inLanguage":"zh-CN",
+      "dateModified":"2026-12-03"
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://www.haokanweb.example/#brand",
+      "name":"好看视频网页版",
+      "description":"浏览器端在线观看短视频的轻量形态，免安装、开箱即用。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"好看视频网页版需要下载安装吗？","acceptedAnswer":{"@type":"Answer","text":"不需要，打开浏览器访问网址即可使用，不产生安装包也不占用本地空间。"}},
+        {"@type":"Question","name":"网页版和移动端的内容一样吗？","acceptedAnswer":{"@type":"Answer","text":"主体内容一致，推荐排序按观看场景做差异处理，收藏数据在同一账号下互通。"}},
+        {"@type":"Question","name":"视频卡顿或者加载慢怎么办？","acceptedAnswer":{"@type":"Answer","text":"先在播放器里降低清晰度，再切换浏览器或关闭占用带宽的标签页。"}},
+        {"@type":"Question","name":"网页版支持倍速和画中画吗？","acceptedAnswer":{"@type":"Answer","text":"支持 0.75 倍到 2 倍的常用倍速，并提供画中画小窗模式。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 搜索 + 标签筛选 ---- */
+  var searchInput = document.getElementById('topicSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var topics = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .topic'));
+  var currentTag = 'all';
+  var grid = document.getElementById('topicGrid');
+  var emptyTip = null;
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    topics.forEach(function(item){
+      var tagMatch = (currentTag === 'all') || (item.getAttribute('data-tag') === currentTag);
+      var pool = (item.innerText + ' ' + (item.getAttribute('data-keywords') || '')).toLowerCase();
+      var kwMatch = !kw || pool.indexOf(kw) !== -1;
+      var show = tagMatch && kwMatch;
+      item.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    if(visible === 0){
+      if(!emptyTip){
+        emptyTip = document.createElement('div');
+        emptyTip.className = 'empty-tip';
+        emptyTip.textContent = '没有匹配的内容，换个关键词试试，例如“剪辑”“生活”或“短剧”。';
+        grid.appendChild(emptyTip);
+      }
+      emptyTip.style.display = '';
+    } else if(emptyTip){
+      emptyTip.style.display = 'none';
+    }
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* ---- 点赞数字变化 ---- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = (liked ? '❤ ' : '♡ ') + (liked ? base + 1 : base);
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* ---- 收藏状态切换 ---- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可稍后回看' : '已取消收藏');
+    });
+  });
+
+  /* ---- 复制链接 ---- */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href.split('#')[0] + '#showcase';
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch(err){}
+        document.body.removeChild(ta);
+        showToast('链接已复制到剪贴板');
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, fallback);
+      } else {
+        fallback();
+      }
+    });
+  }
+
+  /* ---- 分享提示 ---- */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      showToast('已准备分享：可复制本页网址发送给好友');
+    });
+  }
+
+  /* ---- 精选播放反馈 ---- */
+  var featuredPlay = document.getElementById('featuredPlay');
+  if(featuredPlay){
+    featuredPlay.addEventListener('click', function(){
+      showToast('正在加载精选视频，请稍候');
+    });
+  }
+
+  /* ---- FAQ 展开折叠 ---- */
+  document.querySelectorAll('#faqList .faq').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---- 导航高亮 ---- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos){ idx = i; }
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }, {passive:true});
+
+})();
+</script>
+</body>
+</html>
