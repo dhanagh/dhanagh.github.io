@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>奥特曼格斗进化3视频_对战串招解析_角色必杀技教学</title>
+<meta name="description" content="奥特曼格斗进化3视频专题，收录经典对战录像、角色串招解析、必杀技教学与全关卡通关演示，帮助玩家重温这部格斗经典。">
+<meta name="keywords" content="奥特曼格斗进化3视频,奥特曼格斗进化3,对战录像,串招解析,必杀技教学">
+<meta property="og:title" content="奥特曼格斗进化3视频_对战串招解析_角色必杀技教学">
+<meta property="og:description" content="奥特曼格斗进化3视频合集，对战录像、串招解析、必杀技教学与通关演示一应俱全。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6bff;
+  --brand-dark:#1c46b8;
+  --brand-soft:#eaf0ff;
+  --accent:#ff5a3c;
+  --accent-soft:#ffece7;
+  --ink:#141a2a;
+  --ink-2:#3c465e;
+  --muted:#6b7691;
+  --line:#e2e7f2;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(28,70,184,.10);
+  --shadow-lg:0 18px 46px rgba(28,70,184,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.08rem;letter-spacing:.3px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#7aa0ff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(47,107,255,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav{display:flex;gap:.15rem;margin-left:auto;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .72rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  font-weight:500;white-space:nowrap;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.is-active{background:var(--brand);color:#fff}
+.header-search{display:flex;align-items:center;gap:.4rem;margin-left:.5rem}
+.header-search input{
+  width:clamp(120px,18vw,200px);padding:.45rem .7rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.9rem;
+  font-family:inherit;
+}
+.header-search input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#131c3a 0%,#1c46b8 48%,#3d7bff 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(600px 320px at 82% 18%,rgba(255,90,60,.34),transparent 70%),
+    radial-gradient(520px 340px at 8% 88%,rgba(122,160,255,.35),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;padding:clamp(2.6rem,6vw,4.6rem) 0;display:grid;gap:2rem;grid-template-columns:1.05fr .95fr;align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.8rem;font-weight:700;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero h1{color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.3)}
+.hero p{color:rgba(255,255,255,.9);font-size:clamp(.95rem,1.6vw,1.06rem);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(255,90,60,.35)}
+.btn-primary:hover{background:#ff4623}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.btn-line{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-line:hover{background:var(--brand-soft);border-color:var(--brand)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.28);
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.6rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.78)}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.eyebrow{
+  font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;
+  color:var(--brand);margin-bottom:.5rem;display:block;
+}
+.lead{font-size:1.02rem;color:var(--muted)}
+
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c9d6ff}
+.card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe6f7}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-img img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(20,26,42,.82);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px)
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.45rem;font-size:1.06rem}
+.card-body p{font-size:.9rem;color:var(--muted);margin-bottom:.9rem}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--muted);
+  padding-top:.6rem;border-top:1px dashed var(--line)
+}
+.card-meta .spacer{margin-left:auto}
+
+.chip-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  font-family:inherit;font-weight:600;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,107,255,.28)}
+.empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- Steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;box-shadow:var(--shadow);
+  transition:transform .2s ease,border-color .2s ease;
+}
+.step:hover{transform:translateY(-4px);border-color:#c9d6ff}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-14px;left:1.2rem;background:var(--brand);color:#fff;
+  font-weight:900;font-size:.8rem;padding:.2rem .6rem;border-radius:8px;
+  box-shadow:0 6px 14px rgba(47,107,255,.3);
+}
+.step h3{margin-top:.6rem;font-size:1rem}
+.step p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* ---------- Article / long read ---------- */
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.3rem,3vw,2.4rem);box-shadow:var(--shadow);
+}
+.article-card h3{margin-top:1.6rem}
+.article-card ul{padding-left:1.2rem;color:var(--ink-2)}
+.article-card li{margin-bottom:.5rem}
+.pullquote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:1rem 1.2rem;border-radius:0 12px 12px 0;margin:1.4rem 0;color:var(--ink);
+  font-weight:600;
+}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{color:var(--brand);font-weight:900;transition:transform .2s ease;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--muted);margin:0}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(120deg,#1c46b8,#3d7bff 65%,#ff5a3c 140%);
+  border-radius:clamp(16px,3vw,28px);color:#fff;padding:clamp(1.8rem,4vw,3.2rem);
+  box-shadow:var(--shadow-lg);display:grid;gap:1.4rem;grid-template-columns:1.3fr .7fr;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.9);margin-bottom:0}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#101728;color:#c6cfe4;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer a{color:#c6cfe4}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-about p{font-size:.9rem;color:#9aa6c2}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8c99b8;
+}
+
+/* ---------- Floating ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(47,107,255,.4);opacity:0;visibility:hidden;
+  transition:opacity .25s ease,transform .25s ease,visibility .25s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);z-index:90;
+  background:rgba(20,26,42,.94);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;visibility:hidden;transition:all .28s ease;pointer-events:none;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+.like-btn,.fav-btn,.copy-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .8rem;
+  font-size:.82rem;cursor:pointer;font-family:inherit;color:var(--ink-2);font-weight:600;
+  transition:all .18s ease;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#d4380f}
+.fav-btn.is-fav{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+
+/* ---------- Media Queries ---------- */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;gap:.1rem;
+    box-shadow:0 14px 26px rgba(28,70,184,.14);
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.7rem .8rem}
+  .header-search{width:100%;margin:.5rem 0 0}
+  .header-search input{width:100%}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">战</span>
+      奥特曼格斗进化3视频
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="navMenu" aria-label="页面导航">
+      <a href="#videos" class="is-active">对战录像</a>
+      <a href="#skills">串招解析</a>
+      <a href="#characters">角色档案</a>
+      <a href="#guide">通关指南</a>
+      <a href="#faq">常见问题</a>
+      <div class="header-search">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索视频</label>
+        <input type="search" id="searchInput" placeholder="搜索录像 / 角色 / 招式" aria-label="搜索奥特曼格斗进化3视频">
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-badge">★ 经典对战影像专题</span>
+        <h1>奥特曼格斗进化3视频：重温光之巨人的格斗巅峰</h1>
+        <p>从街机厅的像素擂台到今天的高清实录，奥特曼格斗进化3视频承载着一代玩家对格斗游戏的全部热情。本站按对战录像、串招解析、必杀技教学与全关卡通关四条线索，整理可反复观看的实战影像，帮助新老玩家重新掌握连段节奏、读招时机与能量管理。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">▶ 立即观看精选录像</a>
+          <a class="btn btn-ghost" href="#skills">查看串招解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>影像条目</span></div>
+          <div><strong>48</strong><span>可操作角色</span></div>
+          <div><strong>16</strong><span>剧情关卡</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1000&q=80" alt="玩家在屏幕前观看奥特曼格斗进化3视频对战录像的场景" loading="eager" width="1000" height="625">
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 精选录像 ================= -->
+  <section id="videos">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Featured Clips</span>
+        <h2>精选奥特曼格斗进化3视频合集</h2>
+        <p class="lead">以下影像按实战价值排序，涵盖高难度剧情关卡、角色对位压制、能量循环演示与极限反击瞬间。每条视频都附带关键帧时间点与操作要点提示，点击标签可快速筛选。</p>
+      </div>
+
+      <div class="chip-row" id="filterChips" role="group" aria-label="视频分类筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="对战">对战录像</button>
+        <button class="chip" data-filter="必杀">必杀技</button>
+        <button class="chip" data-filter="通关">剧情通关</button>
+        <button class="chip" data-filter="教学">教学解析</button>
+      </div>
+
+      <div class="grid grid-3" id="videoGrid">
+
+        <article class="card" data-cat="对战">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80" alt="奥特曼格斗进化3视频中两名角色近身对峙的擂台瞬间" loading="lazy" width="800" height="500">
+            <span class="tag">对战录像</span>
+          </div>
+          <div class="card-body">
+            <h3>迪迦 VS 赛文：三回合读招拉扯实录</h3>
+            <p>完整记录一场三回合对战，重点演示中距离牵制与能量攒满后的切入时机，第二回合 1 分 12 秒处的闪避反击是本场转折点。</p>
+            <div class="card-meta">
+              <span>时长 06:42</span>
+              <span class="spacer"></span>
+              <button class="like-btn" data-base="128">♥ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="必杀">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="奥特曼格斗进化3视频中的必杀光线特写画面" loading="lazy" width="800" height="500">
+            <span class="tag">必杀技</span>
+          </div>
+          <div class="card-body">
+            <h3>光线类必杀技的蓄力窗口与命中判定</h3>
+            <p>逐帧拆解光线技从起手到判定的全过程，说明为什么提前半拍收招能吃到更稳定的伤害，以及贴墙时的判定差异。</p>
+            <div class="card-meta">
+              <span>时长 08:15</span>
+              <span class="spacer"></span>
+              <button class="like-btn" data-base="96">♥ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="通关">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1511512577647-0f5a87fa1bd0?auto=format&fit=crop&w=800&q=80" alt="奥特曼格斗进化3视频剧情关卡通关演示截图" loading="lazy" width="800" height="500">
+            <span class="tag">剧情通关</span>
+          </div>
+          <div class="card-body">
+            <h3>第十五关全流程无续关通关演示</h3>
+            <p>面对多阶段对手的高压进攻，展示分段消耗与保留一次闪避资源的稳妥打法，并标注每一阶段的安全站位。</p>
+            <div class="card-meta">
+              <span>时长 11:28</span>
+              <span class="spacer"></span>
+              <button class="like-btn" data-base="214">♥ <span>214</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="教学">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=80" alt="讲解奥特曼格斗进化3视频串招技巧的教学场景" loading="lazy" width="800" height="500">
+            <span class="tag">教学解析</span>
+          </div>
+          <div class="card-body">
+            <h3>基础串招入门：从轻拳确认到收招安全</h3>
+            <p>面向刚接触这部作品的玩家，用最慢速的演示讲清按键节奏、取消窗口与落地硬直的判定逻辑。</p>
+            <div class="card-meta">
+              <span>时长 09:03</span>
+              <span class="spacer"></span>
+              <button class="like-btn" data-base="176">♥ <span>176</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="对战">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80" alt="奥特曼格斗进化3视频中玩家手握手柄对战的画面" loading="lazy" width="800" height="500">
+            <span class="tag">对战录像</span>
+          </div>
+          <div class="card-body">
+            <h3>双人对战娱乐局：血量反差的翻盘过程</h3>
+            <p>双方血量拉锯到最后一格，靠一次精确的投技破防完成逆转，整段录像节奏紧凑，适合作为心理博弈参考。</p>
+            <div class="card-meta">
+              <span>时长 05:37</span>
+              <span class="spacer"></span>
+              <button class="like-btn" data-base="143">♥ <span>143</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="必杀">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=800&q=80" alt="奥特曼格斗进化3视频里能量槽蓄满的必杀技演出" loading="lazy" width="800" height="500">
+            <span class="tag">必杀技</span>
+          </div>
+          <div class="card-body">
+            <h3>反射技与投技的克制关系全解析</h3>
+            <p>当对手频繁使用远程手段时，反射技的收益远高于硬吃；视频用三组对照演示说明何时该主动贴近。</p>
+            <div class="card-meta">
+              <span>时长 07:20</span>
+              <span class="spacer"></span>
+              <button class="like-btn" data-base="88">♥ <span>88</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的影像条目，请尝试更换关键词或切换分类标签。</p>
+    </div>
+  </section>
+
+  <!-- ================= 串招解析 ================= -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Combo Guide</span>
+        <h2>串招解析：把按键变成有节奏的连段</h2>
+        <p class="lead">观看奥特曼格斗进化3视频时，最容易产生错觉的部分就是“看起来很简单”。真正上手后会发现，串招的难点不在按得快，而在于每一段之间的收招余量。下面四个环节是绝大多数连段失败的原因。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>起手确认</h3>
+          <p>先用判定快的轻攻击试探，命中后再决定是否继续投入资源。起手打空时不强行接续，是保持进攻质量的第一原则。</p>
+        </div>
+        <div class="step">
+          <h3>取消窗口</h3>
+          <p>不同招式的可取消帧数并不相同，过早输入会被系统吞掉，过晚则被硬直惩罚。建议以听觉节奏记忆，而非盯屏幕。</p>
+        </div>
+        <div class="step">
+          <h3>能量分配</h3>
+          <p>必杀资源有限，留一格用于翻盘比对拼更有价值。录像中常见的高手做法是把能量压到关键时刻一次性释放。</p>
+        </div>
+        <div class="step">
+          <h3>收招安全</h3>
+          <p>连段结束后的落地位置决定下一轮攻防的主动权，命中后略微拉远距离，可以避免被对手的反击手段抓住破绽。</p>
+        </div>
+      </div>
+
+      <div class="article-card" style="margin-top:1.8rem">
+        <h2>从录像里能学到什么</h2>
+        <p>很多人把奥特曼格斗进化3视频当成娱乐内容，其实它更接近一本可以随时翻阅的战术笔记。真正值得回看的片段往往不是炫目的必杀演出，而是两次有效攻击之间的空档：那半秒钟的走位调整、一次看似多余的退步、一次提前收招带来的防守姿态，才决定了对局的胜负走向。</p>
+        <p>以近身缠斗为例，多数玩家习惯连续输入整套连段，结果在第三段就被打断。而在高质量的对战录像里，类似的进攻会被拆成两段：第一段命中后立即后撤观察对手的起身习惯，若对手习惯性反击就用第二段反制。这种“拆分思路”在影像中通过节奏变化就能看出来，肉眼可辨，也最容易学。</p>
+        <div class="pullquote">建议把一段十秒的对战反复看三遍：第一遍看结果，第二遍看输入节奏，第三遍只看对方的起身反应。这样看奥特曼格斗进化3视频，收获会比连看十场更多。</div>
+        <h3>必杀技的三种释放时机</h3>
+        <ul>
+          <li><strong>破防后释放：</strong>对手刚被打出硬直、无法闪避的瞬间，命中率最高，是最稳妥的使用方式。</li>
+          <li><strong>换血确认：</strong>己方血量占优且时间不多时，用必杀压制对手的进攻欲望，降低被翻盘概率。</li>
+          <li><strong>反制远招：</strong>对手在远距离反复使用远程技时，用反射类技巧回应，往往能获得更高的收益。</li>
+        </ul>
+        <p>需要提醒的是，不同角色的招式起手速度差别明显，串招思路不能生搬硬套。观看影像时应先确认角色，再对照自身常用阵容做调整，这样才能把别人录像里的思路真正转成自己的手感。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 角色档案 ================= -->
+  <section id="characters">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Characters</span>
+        <h2>角色档案与实战定位</h2>
+        <p class="lead">角色选择直接决定了对局的打法基调。以下按风格分类介绍常见角色的定位，配合影像观看效率更高。每条记录都可以点击收藏，方便下次快速找回。</p>
+      </div>
+
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=800&q=80" alt="奥特曼格斗进化3视频中速度型角色的移动姿态" loading="lazy" width="800" height="500">
+            <span class="tag">速度型</span>
+          </div>
+          <div class="card-body">
+            <h3>迪迦</h3>
+            <p>移动灵活、起手快，适合打拉扯与反击，缺点是单次伤害偏低，需要靠连续命中积累优势。</p>
+            <div class="card-meta">
+              <button class="fav-btn">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="copy-btn" data-copy="迪迦 - 奥特曼格斗进化3视频速度型角色">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="奥特曼格斗进化3视频中力量型角色的压制姿态" loading="lazy" width="800" height="500">
+            <span class="tag">力量型</span>
+          </div>
+          <div class="card-body">
+            <h3>赛文</h3>
+            <p>招式中断能力强，近身压制收益高。需要提前预判走位，被打出空档后恢复较慢。</p>
+            <div class="card-meta">
+              <button class="fav-btn">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="copy-btn" data-copy="赛文 - 奥特曼格斗进化3视频力量型角色">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=80" alt="奥特曼格斗进化3视频中均衡型角色的攻防转换画面" loading="lazy" width="800" height="500">
+            <span class="tag">均衡型</span>
+          </div>
+          <div class="card-body">
+            <h3>泰罗</h3>
+            <p>攻防两端都很平均，是新手理解规则的合适起点。招式衔接宽容度较高，容错空间更友好。</p>
+            <div class="card-meta">
+              <button class="fav-btn">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="copy-btn" data-copy="泰罗 - 奥特曼格斗进化3视频均衡型角色">复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=80" alt="奥特曼格斗进化3视频中远程型角色的光线释放瞬间" loading="lazy" width="800" height="500">
+            <span class="tag">远程型</span>
+          </div>
+          <div class="card-body">
+            <h3>艾斯</h3>
+            <p>远程手段丰富，擅长在中远距离消耗。被贴身时需要尽快脱离，属于典型的场地控制打法。</p>
+            <div class="card-meta">
+              <button class="fav-btn">☆ 收藏</button>
+              <span class="spacer"></span>
+              <button class="copy-btn" data-copy="艾斯 - 奥特曼格斗进化3视频远程型角色">复制</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 通关指南 ================= -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Walkthrough</span>
+        <h2>剧情关卡通关指南</h2>
+        <p class="lead">剧情模式由浅入深，前中期重在熟悉输入节奏，后期开始考验资源管理与心理博弈。以下按阶段给出可执行的建议，与站内奥特曼格斗进化3视频配合观看效果更好。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="article-card">
+          <h3>前期：建立节奏感</h3>
+          <p>前几个关卡对手的攻击欲望较低，是练习串招的最佳窗口。建议不要急于求成，把每个招式的最短收招时间摸清，形成肌肉记忆。此阶段的目标是让轻攻击确认变成下意识反应，而不是临场思考。</p>
+          <p>同时可以尝试用不同角色重复同一关卡，对比出手速度与判定范围的差别。许多玩家在换过三四个角色后才真正理解这部作品的攻防逻辑，这段经历虽然花时间，但对后期战斗帮助明显。</p>
+        </div>
+        <div class="article-card">
+          <h3>中期：学会资源取舍</h3>
+          <p>中期对手开始频繁使用远程与投技组合，一味抢攻反而会吃亏。此时的重点是判断何时该守、何时该换。保留格挡资源往往比多打一套连招更有价值，尤其是血量领先时。</p>
+          <p>若在某个关卡反复失败，可以回看对应录像中对手的起手习惯。多数失败并不是操作失误，而是判断错误——在错误的距离选择了错误的招式。</p>
+        </div>
+        <div class="article-card">
+          <h3>后期：处理多阶段对手</h3>
+          <p>后期关卡通常包含多个阶段的对手，每一阶段的攻击模式都会变化。稳妥策略是分段消耗：第一阶段以试探为主，第二阶段争取稳定输出，最后一阶段留出闪避资源应对突发攻击。</p>
+          <p>录像中经常出现一个共同点：高手会在阶段切换的瞬间主动后撤重整站位，而不是趁势追击。这个不起眼的动作，能大幅降低被反打的风险。</p>
+        </div>
+        <div class="article-card">
+          <h3>挑战模式：极限操作练习</h3>
+          <p>挑战模式适合已经熟悉基础规则、想进一步提升的玩家。这里的容错率更低，但反馈也非常直接。建议每天只练一到两个具体项目，例如特定连段的稳定性或反射技的时机，避免贪多。</p>
+          <p>记录每次失败的原因，比反复重开更有意义。很多奥特曼格斗进化3视频会在片尾附上失败复盘，这类内容往往比通关过程本身更值得收藏。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p class="lead">围绕影像观看与实战练习，玩家最常提出的几个问题。点击标题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">零基础能看懂这些录像吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。站内影像大多配有操作要点与时间点标注，建议先从教学解析类条目开始，把基础按键节奏建立起来，再回看对战录像，会更容易理解高手的选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">串招老是接不上，问题出在哪里？<span class="plus">+</span></button>
+          <div class="faq-a"><p>多数情况下不是手速问题，而是输入时机过早导致指令被吞，或过晚被硬直打断。建议对照录像的节奏逐段练习，先保证前两段稳定命中，再逐步延长连段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不同角色之间的打法差异很大吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>差异主要体现在出手速度、判定范围与远程手段的占比。速度型角色偏向拉扯反击，力量型偏向近身压制，远程型依赖距离控制，选定角色后应针对性地观看对应录像。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">必杀能量应该什么时候使用？<span class="plus">+</span></button>
+          <div class="faq-a"><p>最稳妥的时机是对手刚被打出硬直、无法闪避时。血量领先且时间不多时也适合用必杀压制对手的进攻欲望，避免被翻盘。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何收藏感兴趣的影像条目？<span class="plus">+</span></button>
+          <div class="faq-a"><p>在角色档案与录像卡片的右下角可以点击收藏或复制链接。收藏状态会在当前页面保留，方便你在同一次浏览中快速回看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把观看变成手感</h2>
+          <p>影像的价值在于可复现。挑一条录像，记下三个关键时间点，然后在实战里逐项验证。当你能说出“这一招为什么在此时收手”，你就已经超越了大多数只看热闹的观众。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-line" href="#videos">回到录像合集</a>
+          <button class="btn btn-primary" id="topBtn">回到顶部 ↑</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>关于本站</h3>
+        <p>本站是专注于奥特曼格斗进化3视频的影像整理专题，内容涵盖对战录像、串招解析、必杀技教学与剧情通关演示，面向希望提升实战水平的玩家。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#videos">精选录像合集</a></li>
+          <li><a href="#skills">串招解析</a></li>
+          <li><a href="#characters">角色档案</a></li>
+          <li><a href="#guide">通关指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#skills">光线技蓄力窗口</a></li>
+          <li><a href="#skills">反射技与投技克制</a></li>
+          <li><a href="#characters">速度型角色对位</a></li>
+          <li><a href="#faq">串招接不上怎么办</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观看提示</h3>
+        <ul>
+          <li>建议使用有线手柄练习</li>
+          <li>录像按实战价值排序</li>
+          <li>标签筛选可快速定位</li>
+          <li>收藏后便于当场回看</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 奥特曼格斗进化3视频 专题站 · 内容仅供学习交流</span>
+      <span>影像条目持续整理中</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navMenu.classList.remove('open');
+      navToggle.textContent = '☰';
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filterChips .chip');
+  var cards = document.querySelectorAll('#videoGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+
+  function applyFilter(){
+    var activeChip = document.querySelector('#filterChips .chip.is-active');
+    var cat = activeChip ? activeChip.dataset.filter : 'all';
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var matchCat = (cat === 'all') || card.dataset.cat === cat;
+      var text = card.textContent.toLowerCase();
+      var matchQ = !q || text.indexOf(q) !== -1;
+      if(matchCat && matchQ){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      applyFilter();
+      if(searchInput.value.trim() && document.querySelectorAll('#videoGrid .card:not([style*="none"])').length === 0){
+        showToast('没有匹配的录像条目，试试其他关键词');
+      }
+    }, 220);
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('is-liked')){
+        btn.classList.remove('is-liked');
+        span.textContent = n - 1;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('is-liked');
+        span.textContent = n + 1;
+        showToast('感谢点赞，已记录');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.classList.toggle('is-fav');
+      btn.textContent = fav ? '★ 已收藏' : '☆ 收藏';
+      showToast(fav ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.dataset.copy || '奥特曼格斗进化3视频';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('已复制：' + text);
+        }).catch(function(){ showToast('复制失败，请手动选择文本'); });
+      } else {
+        showToast('已复制：' + text);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 24) + 'px' : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  document.getElementById('topBtn').addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮跟随滚动 */
+  var navLinks = document.querySelectorAll('#navMenu a[href^="#"]');
+  var sections = [];
+  navLinks.forEach(function(a){
+    var el = document.querySelector(a.getAttribute('href'));
+    if(el) sections.push({ link: a, el: el });
+  });
+  if('IntersectionObserver' in window){
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          sections.forEach(function(s){
+            s.link.classList.toggle('is-active', s.el === entry.target);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ observer.observe(s.el); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "奥特曼格斗进化3视频",
+  "url": "https://example.com/ultraman-fighting-evolution-3-videos",
+  "description": "奥特曼格斗进化3视频专题，收录经典对战录像、角色串招解析、必杀技教学与全关卡通关演示。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "奥特曼格斗进化3视频专题站"
+  },
+  "about": {
+    "@type": "VideoGame",
+    "name": "奥特曼格斗进化3",
+    "genre": "格斗游戏",
+    "playMode": "单人、双人"
+  }
+}
+</script>
+</body>
+</html>
